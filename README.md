@@ -1,3 +1,5 @@
+![A caricaturist sketches an exaggerated dip while a time-series chart poses on a stool.](figures/chart-caricature.png)
+
 # Time Series Caricatures
 
 **What would a caricaturist keep from a chart?** This research prototype learns a small visual atlas of recurring price shapes, then asks which strokes make each shape recognizable. A separate experiment checks whether recognition says anything about what happens next.
