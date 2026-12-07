@@ -1,0 +1,103 @@
+{
+  "eraser": [
+    {
+      "family": "P01",
+      "selected_stroke": 3,
+      "train_events": 7,
+      "test_events": 6,
+      "mean_margin_drop": -0.10050979256629944,
+      "control_margin_drop": -0.006627248600125313,
+      "switches": 0,
+      "control_switch_rate": 0.1111111111111111
+    },
+    {
+      "family": "P03",
+      "selected_stroke": 1,
+      "train_events": 6,
+      "test_events": 8,
+      "mean_margin_drop": 0.2660595774650574,
+      "control_margin_drop": 0.08207882940769196,
+      "switches": 0,
+      "control_switch_rate": 0.08333333333333333
+    },
+    {
+      "family": "P05",
+      "selected_stroke": 1,
+      "train_events": 9,
+      "test_events": 6,
+      "mean_margin_drop": 0.31479310989379883,
+      "control_margin_drop": 0.010401071980595589,
+      "switches": 1,
+      "control_switch_rate": 0.05555555555555555
+    },
+    {
+      "family": "P06",
+      "selected_stroke": 2,
+      "train_events": 7,
+      "test_events": 4,
+      "mean_margin_drop": -0.04239058494567871,
+      "control_margin_drop": 0.1644333451986313,
+      "switches": 0,
+      "control_switch_rate": 0.0
+    },
+    {
+      "family": "P07",
+      "selected_stroke": 3,
+      "train_events": 6,
+      "test_events": 3,
+      "mean_margin_drop": 0.7108051180839539,
+      "control_margin_drop": 0.20178750157356262,
+      "switches": 3,
+      "control_switch_rate": 0.2222222222222222
+    },
+    {
+      "family": "P08",
+      "selected_stroke": 3,
+      "train_events": 6,
+      "test_events": 4,
+      "mean_margin_drop": 0.02728615701198578,
+      "control_margin_drop": 0.2087736278772354,
+      "switches": 0,
+      "control_switch_rate": 0.25
+    },
+    {
+      "family": "P10",
+      "selected_stroke": 2,
+      "train_events": 6,
+      "test_events": 6,
+      "mean_margin_drop": 0.262586385011673,
+      "control_margin_drop": 0.12544365227222443,
+      "switches": 0,
+      "control_switch_rate": 0.05555555555555555
+    },
+    {
+      "family": "P11",
+      "selected_stroke": 3,
+      "train_events": 3,
+      "test_events": 3,
+      "mean_margin_drop": 0.5573031902313232,
+      "control_margin_drop": 0.5215742588043213,
+      "switches": 0,
+      "control_switch_rate": 0.2222222222222222
+    },
+    {
+      "family": "P12",
+      "selected_stroke": 3,
+      "train_events": 8,
+      "test_events": 4,
+      "mean_margin_drop": 0.06936757266521454,
+      "control_margin_drop": 0.07673444598913193,
+      "switches": 0,
+      "control_switch_rate": 0.0
+    }
+  ],
+  "accepted_real": 4,
+  "query_dates": 8,
+  "surrogate_median": 3.0,
+  "surrogate_range": [
+    1,
+    6
+  ],
+  "surrogates_at_least_real": 40,
+  "surrogates": 99
+}

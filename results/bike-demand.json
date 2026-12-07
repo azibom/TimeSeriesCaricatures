@@ -1,0 +1,23 @@
+{
+  "train_days": 359,
+  "test_days": 364,
+  "test_mae_rentals_per_hour": {
+    "calendar": 194.80979939501276,
+    "calendar_and_morning_level": 88.32454030278376,
+    "calendar_level_and_shape": 80.10848853809031
+  },
+  "test_pair_ablation_mae": {
+    "06-07": 80.20205747997244,
+    "07-08": 79.80772392690483,
+    "08-09": 80.09712434133371,
+    "09-10": 81.34074134115738
+  },
+  "shape_minus_level_mae_approx_block_interval": [
+    -11.04461626976944,
+    -5.823072328694633
+  ],
+  "training_chart_group_sizes": [
+    63,
+    62
+  ]
+}

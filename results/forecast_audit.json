@@ -1,0 +1,92 @@
+{
+  "validation": {
+    "dates": 72,
+    "flat": 5.382634397342027,
+    "shape": 6.650056367224037,
+    "shape_context": 6.65232876800671,
+    "shape_context_scaled": 6.799929964067331,
+    "move_unconditional": 4.2634068750345255,
+    "move_visual": 5.305175747963589,
+    "move_scaled": 5.629738024246927
+  },
+  "test": {
+    "dates": 67,
+    "flat": 4.128384745464538,
+    "shape": 6.266323933936252,
+    "shape_context": 6.580220153629032,
+    "shape_context_scaled": 6.038360497934433,
+    "move_unconditional": 4.228986479635072,
+    "move_visual": 5.850938370210368,
+    "move_scaled": 5.334167417996825
+  },
+  "gates": {
+    "shape_only": {
+      "threshold": 0.3301712304353714,
+      "validation": {
+        "dates": 22,
+        "flat": 4.667570539636273,
+        "shape": 5.739702878964597,
+        "shape_context": 5.840132412631661,
+        "shape_context_scaled": 5.70728150056215,
+        "move_unconditional": 3.845989052902603,
+        "move_visual": 5.149885885615915,
+        "move_scaled": 4.911141191019979
+      },
+      "test": {
+        "dates": 30,
+        "flat": 4.3714967306874986,
+        "shape": 7.284901184377802,
+        "shape_context": 7.174606167356655,
+        "shape_context_scaled": 6.676190342145105,
+        "move_unconditional": 4.111011742102333,
+        "move_visual": 5.96768328609616,
+        "move_scaled": 5.258108807730196
+      }
+    },
+    "context_and_agreement": {
+      "threshold": 0.36319444444444443,
+      "validation": {
+        "dates": 22,
+        "flat": 4.775579001409187,
+        "shape": 5.891836251686502,
+        "shape_context": 5.913951093971847,
+        "shape_context_scaled": 5.738536599807977,
+        "move_unconditional": 4.154608722668205,
+        "move_visual": 5.031111502969839,
+        "move_scaled": 5.1215536194662725
+      },
+      "test": {
+        "dates": 11,
+        "flat": 4.113217838920188,
+        "shape": 6.361103399613322,
+        "shape_context": 6.350969428485429,
+        "shape_context_scaled": 6.38827062152427,
+        "move_unconditional": 2.7169117163959884,
+        "move_visual": 4.257988241964363,
+        "move_scaled": 4.393928721939616
+      }
+    }
+  },
+  "retrospective_equal_coverage": {
+    "shape_only": {
+      "dates": 11,
+      "flat": 4.869813063238491,
+      "shape": 8.450629133741463,
+      "shape_context": 7.7596736772197765,
+      "shape_context_scaled": 7.174171355394656,
+      "move_unconditional": 3.8767146000957284,
+      "move_visual": 6.353512559130587,
+      "move_scaled": 4.739296871609311
+    },
+    "context_and_agreement": {
+      "dates": 11,
+      "flat": 4.113217838920188,
+      "shape": 6.361103399613322,
+      "shape_context": 6.350969428485428,
+      "shape_context_scaled": 6.38827062152427,
+      "move_unconditional": 2.716911716395988,
+      "move_visual": 4.257988241964363,
+      "move_scaled": 4.3939287219396155
+    }
+  }
+}
